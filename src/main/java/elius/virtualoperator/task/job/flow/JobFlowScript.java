@@ -64,7 +64,7 @@ public class JobFlowScript extends JobFlow {
 
 	@Override
 	protected void checkConditions() {
-		throw new UnsupportedOperationException("notImplemented() cannot be performed because must be implemented");
+		/* Not yet implemented */
 	}
 	
 
@@ -98,7 +98,7 @@ public class JobFlowScript extends JobFlow {
 
 	@Override
 	protected void checkInstructions() {
-		throw new UnsupportedOperationException("notImplemented() cannot be performed because must be implemented");
+		/* Not yet implemented */
 	}
 
 	
@@ -173,7 +173,7 @@ public class JobFlowScript extends JobFlow {
 	
 	@Override
 	protected void doActions() {
-		throw new UnsupportedOperationException("notImplemented() cannot be performed because must be implemented");
+		/* Not yet implemented */
 	}
 
 }
