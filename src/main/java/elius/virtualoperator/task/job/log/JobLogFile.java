@@ -109,7 +109,7 @@ public class JobLogFile extends JobLog {
 
 		// Create File object with logs path and file name
 		File file = new File(logsPath, fileName);
-		
+
 		// Check if file exist
 		if (!file.exists()) {
 			
@@ -139,7 +139,7 @@ public class JobLogFile extends JobLog {
 
 
         // Set complete filename path
-    	Path path = Paths.get(job.getUrl());
+    	Path path = Paths.get(file.toURI());
     	
 		try {
 	        // Create job step
@@ -162,7 +162,7 @@ public class JobLogFile extends JobLog {
 		} catch (IOException e) {
 			
 			// Log error
-			logger.error("Error reading log={}",job.getUrl(), e);
+			logger.error("Error reading log={}",fileName, e);
 			
 			// Return error
 			return 1;
